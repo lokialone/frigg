@@ -24,6 +24,6 @@
   "license": "ISC",
   "dependencies": {
     "konva": "^2.6.0",
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
